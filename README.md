@@ -1,2 +1,2 @@
 # super-duper-garbanzo
-2026, starting my AI learning journey
+2026, Day1: starting my AI learning journey  create accounts in N8n and Gumloop, and watched two tutorial videos, alhtough I am still confused.... 
