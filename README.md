@@ -1,2 +1,3 @@
 # super-duper-garbanzo
 2026, Day1: starting my AI learning journey  create accounts in N8n and Gumloop, and watched two tutorial videos, alhtough I am still confused.... 
+Sat Mar 14th, just finished my first N8N workflow, a stock price reporter! 
